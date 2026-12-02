@@ -4,6 +4,8 @@ Plataforma de **rastreamento de frotas e telemetria IoT em tempo real**, escrita
 
 ![Go](https://img.shields.io/badge/Go-1.22%2B-00ADD8?logo=go) ![License](https://img.shields.io/badge/license-MIT-green)
 
+> **Por que é desenhado assim, e onde estão os limites:** [`docs/CONTEXTO.md`](docs/CONTEXTO.md).
+
 ## Sumário
 
 - [Arquitetura](#arquitetura)
